@@ -68,12 +68,6 @@ PEGASUS is a promising new model for abstractive text summarization. It has the 
 ## Results
 We conducted one epoch of training due to low computing power on our model, but unfortunately, the achieved accuracy was relatively low. The model's performance during this initial training phase did not meet our expectations. We acknowledge that further iterations and adjustments are necessary to improve accuracy and enhance the model's capabilities. The low accuracy obtained after one epoch suggests that additional training or modifications to the model architecture, hyperparameters, or dataset may be required to achieve desired performance levels. Further investigation and experimentation will be conducted to address these concerns and enhance the accuracy of the model.
 
-## Contributions
-Contributions to this project are welcome! To contribute, please follow the standard GitHub workflow for pull requests.
 
-## Contact Information
-If you have any questions or comments about this project, feel free to contact the project maintainer at prajwalgbdr03@gmail.com.
 
-## License
-This project is licensed under the MIT License - see the LICENSE file for details.
 
